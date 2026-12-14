@@ -1,0 +1,9 @@
+# Default owner for everything
+*                           @Donsisi
+
+# Security-critical paths: keep an explicit owner so reviews cannot be skipped by accident
+/SECURITY.md                @Donsisi
+/docs/adr/                  @Donsisi
+/services/core/internal/authz/   @Donsisi
+/infra/                     @Donsisi
+/.github/                   @Donsisi
