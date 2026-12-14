@@ -20,6 +20,7 @@ This folder records significant architecture decisions for My Lawyer, with the c
 | 0005 | LLM hosting, model selection and evaluation policy | Planned |
 | 0006 | Hosting topology and data residency | Planned |
 | 0007 | Money representation and ledger design | Planned |
+| [0008](./0008-client-paid-connection-fee.md) | Client-paid connection fee, free lawyer panel | Proposed |
 
 ## Template
 

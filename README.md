@@ -7,13 +7,15 @@ A LegalTech platform that makes legal help easy to reach: citizens describe thei
 ## Documentation
 - [Master prompt (project brief)](docs/Software_Architect_Master_Prompt.md)
 - [Architecture Blueprint v0.1](docs/Architecture_Blueprint.md)
+- [Product reference model and monetization](docs/Product_Reference_Model.md)
 - [Architecture Decision Records](docs/adr/README.md)
+- [Working from a phone (Termux and Acode)](docs/DEV_ON_PHONE.md)
 - [Security policy](SECURITY.md)
 
 ## Repository layout
 
 ```
-docs/                    Blueprint and ADRs
+docs/                    Blueprint, reference model and ADRs
 services/core/           Go modular monolith (see ADR-0001)
 infra/docker/            Local development stack
 .github/                 CODEOWNERS and CI
