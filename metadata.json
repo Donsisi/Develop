@@ -1,0 +1,5 @@
+{
+  "name": "My Lawyer",
+  "description": "LegalTech platform core API for lawyer-client matching, fail-closed authorization, connection fee pricing, and offer-first unlock state machine.",
+  "requestFramePermissions": []
+}

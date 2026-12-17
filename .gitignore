@@ -1,0 +1,34 @@
+# Secrets and local config (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+secrets/
+
+# Go
+bin/
+*.test
+*.out
+coverage.*
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# Infrastructure
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
